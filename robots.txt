@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blizzardidivider.github.io/dayz-server-config-editor/sitemap.xml
